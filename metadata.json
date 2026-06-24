@@ -1,0 +1,6 @@
+{
+  "name": "Project Win Solution",
+  "description": "Website company profile profesional untuk Project Win Solution, kontraktor renovasi dan pembangunan rumah tinggal, plafon, kanopi, batu roster, dan interior di Jabodetabek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
